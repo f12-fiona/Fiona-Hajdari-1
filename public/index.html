@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rroba — Modern Clothing</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="logo">Rroba<span>.</span></a>
+      <nav>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#assistant">Ask AI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Wear the moment.</h1>
+        <p>Curated clothing made from honest fabrics. Designed for everyday life — and the days you want to remember.</p>
+        <a class="btn" href="#collection">Shop the collection</a>
+      </div>
+    </section>
+
+    <section id="collection" class="collection">
+      <div class="container">
+        <h2>New arrivals</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-img card-img-1"></div>
+            <h3>Linen Overshirt</h3>
+            <p>Breathable linen, relaxed cut. €89</p>
+          </article>
+          <article class="card">
+            <div class="card-img card-img-2"></div>
+            <h3>Wide Leg Trouser</h3>
+            <p>Heavy cotton twill, structured drape. €110</p>
+          </article>
+          <article class="card">
+            <div class="card-img card-img-3"></div>
+            <h3>Cropped Knit</h3>
+            <p>Merino wool blend, ribbed hem. €75</p>
+          </article>
+          <article class="card">
+            <div class="card-img card-img-4"></div>
+            <h3>Tailored Blazer</h3>
+            <p>Wool-rich, half lined. €185</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Rroba</h2>
+        <p>Rroba is a small clothing house from Tirana. We design considered pieces in limited runs, with sourcing focused on natural fibres and small-batch European mills. Free returns within 30 days, worldwide shipping, and a real human on the other end of every order.</p>
+      </div>
+    </section>
+
+    <section id="assistant" class="assistant">
+      <div class="container">
+        <h2>Ask our AI stylist</h2>
+        <p class="muted">Powered by Gemini 2.0. Ask about sizing, materials, care, shipping, or styling tips.</p>
+
+        <div class="chat" id="chat" aria-live="polite"></div>
+
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <input id="chat-input" type="text" placeholder="e.g. What is the linen overshirt made of?" required />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Rroba. Made with care in Tirana.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
